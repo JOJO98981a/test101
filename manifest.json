@@ -1,0 +1,1 @@
+{"action":{"default_icon":"assets/dabao.jpg","default_title":"叫大寶出來跳舞"},"background":{"service_worker":"background.js"},"description":"每 30 分鐘跳出一隻大寶北極熊，跳舞 5 分鐘陪你休息。","icons":{"128":"assets/dabao.jpg"},"manifest_version":3,"name":"大寶跳舞提醒","permissions":["alarms"],"version":"1.0.0"}
