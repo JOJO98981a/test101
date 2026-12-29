@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>大寶跳舞時間</title>
+    <link rel="stylesheet" href="dance.css" />
+  </head>
+  <body>
+    <main class="stage" aria-live="polite">
+      <p class="eyebrow">休息一下</p>
+      <h1>大寶來跳舞了</h1>
+
+      <div class="dance-row">
+        <div class="dabao-wrap" aria-label="大寶北極熊正在跳舞">
+          <img class="dabao" src="assets/dabao.jpg" alt="穿灰色星星衣的大寶北極熊" />
+          <span class="note note-one" aria-hidden="true">♪</span>
+          <span class="note note-two" aria-hidden="true">♫</span>
+          <span class="note note-three" aria-hidden="true">♪</span>
+        </div>
+
+        <button id="go-away" class="go-away" type="button" aria-label="叫大寶走開">
+          <img src="assets/dabao.jpg" alt="" />
+          <span>大寶走開</span>
+        </button>
+      </div>
+
+      <p class="timer">大寶還會跳 <strong id="countdown">5:00</strong></p>
+      <p class="hint">不想看的話，點旁邊的小大寶就好。</p>
+    </main>
+    <script src="dance.js"></script>
+  </body>
+</html>

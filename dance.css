@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow: hidden;
+  color: #263238;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.95), transparent 34%),
+    linear-gradient(160deg, #e8f6ff 0%, #fff7e8 58%, #ffeef5 100%);
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 18px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  color: #6b7c8d;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.dance-row {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dabao-wrap {
+  position: relative;
+  width: 270px;
+  height: 270px;
+}
+
+.dabao {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transform-origin: 50% 88%;
+  animation: dabao-dance 0.9s ease-in-out infinite;
+  filter: drop-shadow(0 16px 14px rgba(69, 90, 100, 0.18));
+}
+
+.note {
+  position: absolute;
+  color: #7e9bb5;
+  font-size: 34px;
+  font-weight: 700;
+  animation: note-float 1.8s ease-in-out infinite;
+}
+
+.note-one {
+  top: 18px;
+  left: 4px;
+}
+
+.note-two {
+  top: 2px;
+  right: 12px;
+  animation-delay: 0.45s;
+}
+
+.note-three {
+  right: -2px;
+  bottom: 54px;
+  animation-delay: 0.9s;
+}
+
+.go-away {
+  position: absolute;
+  right: 0;
+  bottom: 18px;
+  width: 82px;
+  padding: 6px 6px 8px;
+  border: 2px solid rgba(96, 125, 139, 0.22);
+  border-radius: 20px;
+  color: #455a64;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 8px 20px rgba(69, 90, 100, 0.14);
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  transition: transform 160ms ease, background 160ms ease;
+}
+
+.go-away:hover,
+.go-away:focus-visible {
+  background: #ffffff;
+  transform: translateY(-2px) rotate(-2deg);
+}
+
+.go-away img {
+  display: block;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 2px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.timer {
+  margin: 4px 0 2px;
+  font-size: 17px;
+}
+
+.timer strong {
+  color: #d45d79;
+  font-variant-numeric: tabular-nums;
+}
+
+.hint {
+  margin: 0;
+  color: #78909c;
+  font-size: 13px;
+}
+
+@keyframes dabao-dance {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-5deg) scale(1, 1);
+  }
+  25% {
+    transform: translateY(-18px) rotate(0deg) scale(0.98, 1.03);
+  }
+  50% {
+    transform: translateY(0) rotate(5deg) scale(1.03, 0.96);
+  }
+  75% {
+    transform: translateY(-14px) rotate(0deg) scale(0.98, 1.03);
+  }
+}
+
+@keyframes note-float {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: translateY(8px) rotate(-8deg);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-10px) rotate(8deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dabao,
+  .note {
+    animation-duration: 2.4s;
+  }
+}
